@@ -87,6 +87,7 @@ ys_data/
 | 2026-11-23 | ciit-v2x 项目移入 courses/车路协同系统装调与测试/，更新目录结构与日期 | Cline |
 | 2026-11-26 | 整理 icv/ 专业带头人工作目录（13个子目录，约4.0G），更新 README.md 与 about.md 中的 icv 说明 | Cline |
 | 2026-11-30 | 将 personal/ 迁移为符号链接，指向 /home/swan/ys_data/personal/，并初始化 VitePress 项目结构 | Cline |
+| 2026-11-30 | 创建 docs/about/index.md 解决 VitePress 死链接检查问题 | Cline |
 
 ---
 
