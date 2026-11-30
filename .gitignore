@@ -1,3 +1,12 @@
+# 依赖目录
+node_modules/
+
+# 构建产物
+dist/
+docs/.vitepress/dist/
+.vitepress/cache/
+
+# 系统文件
 .DS_Store
 Thumbs.db
 *.log
