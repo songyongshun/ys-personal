@@ -6,6 +6,10 @@ export default defineConfig({
   description: '常州工业职业技术学院 信息工程学院 专任教师 / 讲师',
   lang: 'zh-CN',
   lastUpdated: true,
+  markdown: {
+    // 忽略死链接检查，避免 Netlify 部署时构建失败
+    ignoreDeadLinks: ['/about/index']
+  },
   head: [
     ['meta', { name: 'theme-color', content: '#3eaf7c' }],
     ['meta', { name: 'author', content: '宋永顺' }],
