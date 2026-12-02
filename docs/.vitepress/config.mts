@@ -34,7 +34,9 @@ export default defineConfig({
       '/projects/': [
         { text: '校企合作', link: '/projects/' },
         { text: '专业建设（专业带头人）', link: '/projects/#专业建设' },
-        { text: '虚拟仿真项目', link: '/projects/#虚拟仿真' }
+        { text: '虚拟仿真项目', link: '/projects/#虚拟仿真' },
+        { text: '过关赛', link: '/projects/#过关赛' },
+        { text: '科研资助材料', link: '/projects/#科研资助材料' }
       ]
     },
     socialLinks: [
